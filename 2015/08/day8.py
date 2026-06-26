@@ -1,16 +1,18 @@
-with open("8.txt", "rb") as f:
-    b = f.readlines()
-
-# x = ",".join(map(lambda x: str(x), list(b))).split("10,")
-# bs = [len(v) for v in x]
-
-with open("8.txt", "r") as f:
+with open("test.txt", "r") as f:
     d = f.readlines()
 
-print(len(b[0]))
-print(len(d[0]))
 
-# print(x)
+# x = [(len(literal_eval(v.replace("\n", ""))), len(v.replace("\n", ""))) for v in d]
+x = [(len(r"{}".format(v.rstrip())), v) for v in d]
 
-print(ord("\n"))
-print(ord("n"))
+
+print(x)
+# with open("test.txt", "rb") as f:
+#     d = f.readlines()
+#
+# c = [(len(repr(b)) - 1) - len(b) for b in d]
+# y = [(len(repr(b)), len(b)) for b in d]
+#
+# print(sum(c))
+# print(d)
+# print(y)
