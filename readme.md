@@ -13,8 +13,10 @@ If I struggle'd with something I add 🥵
 
 | Year | Day | Language | Stars |
 |------|-----|----------|-----------|
+| 2025 | 2   | Python   | ⭐️ |
 | 2025 | 1   | Python   | ⭐️⭐️ |
-| 2015 | 13  | Python   | 🥵 |
+| 2017 | 1   | Go       | ⭐️   |
+| 2015 | 13  | Python   | 🥵   |
 | 2015 | 11  | Python   | ⭐️⭐️ |
 | 2015 | 10  | Python   | ⭐️⭐️ |
 | 2015 | 9   | Python   | ⭐️⭐️ |

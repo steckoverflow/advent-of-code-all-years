@@ -3,7 +3,7 @@
 
 from random import choice
 
-lst = [i + 1 for i in range(0, 1000)]
+lst = [i + 1 for i in range(1000)]
 
 print("Generating a list of 1000 numbers (sorted)")
 print("Running Binary search on random number ...")
@@ -28,8 +28,10 @@ def binary_search(arr, item):
     return None
 
 
-three_random_choices = [choice(lst) for _ in range(0, 3)]
+three_random_choices = [choice(lst) for _ in range(3)]
 
 for n_choice in three_random_choices:
     sr = binary_search(lst, n_choice)
     print(f"Random choice: {n_choice}. Outcome: {sr}")
+
+# NOTE: Would be fascinating to run this 1_000_000 times and create a chart of the distribution.
