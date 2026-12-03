@@ -13,6 +13,7 @@ If I struggle'd with something I add 🥵
 
 | Year | Day | Language | Stars |
 |------|-----|----------|-----------|
+| 2026 | 1   | Gleam    | ⭐️ |
 | 2025 | 2   | Python   | ⭐️ |
 | 2025 | 1   | Python   | ⭐️⭐️ |
 | 2017 | 1   | Go       | ⭐️   |
