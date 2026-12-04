@@ -1,5 +1,11 @@
 # advent_of_code_2026
 
+## Completion
+
+| Day | Language | Stars |
+|-----|----------|-------|
+| 1   | Gleam    | ⭐️⭐️ |
+
 ## Development
 
 ```sh
